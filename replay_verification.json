@@ -1,0 +1,15 @@
+{
+  "standalone_replay": "PASS",
+  "cases": 6,
+  "all_geometry_metrics_equal": true,
+  "all_dense_raster_receipts_equal": true,
+  "all_standard_baseline_metrics_equal": true,
+  "excluded_comparison_fields": [
+    "wall timing"
+  ],
+  "data_inputs": "existing verified public geometry, exact decoded hashes checked",
+  "actual_stock_flatboi": "NOT_RUN",
+  "tests": "10/10 unit tests PASS, including injected raster failure and fresh TIFXYZ metadata; real native CLI auto/w058/z_dbg R2 smoke PASS",
+  "r2_old_new_cli_mesh_and_coordinates": "exact bytes for accepted OBJ; accepted TIFXYZ XYZ and mask unchanged; refreshed metadata only; chart/raster acceptance unchanged",
+  "r2_changes": "exact chart independent of raster; optional raster failure explicit; regenerated output metadata only; p95 metric wording explicit"
+}

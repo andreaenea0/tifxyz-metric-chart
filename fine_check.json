@@ -1,0 +1,26 @@
+{
+  "PH1447_w058": {
+    "factor": 4,
+    "matched_sites": 4567387,
+    "max_vox": 2.21904311429525,
+    "p95_vox": 0.09527065280276768,
+    "p99_vox": 0.236861308866295,
+    "mean_vox": 0.01709339331086835,
+    "fraction_le_1voxel": 0.9999154877832774,
+    "source_overlap_max_vox": 3.777415196472282e-12,
+    "resampled_overlap_max_vox": 0.0,
+    "seconds": 18.02980525100429
+  },
+  "PH1447_w060": {
+    "factor": 4,
+    "matched_sites": 4767331,
+    "max_vox": 2.5244470518653697,
+    "p95_vox": 0.09538625743567442,
+    "p99_vox": 0.24060039128561522,
+    "mean_vox": 0.01724900877939435,
+    "fraction_le_1voxel": 0.9998802264831202,
+    "source_overlap_max_vox": 2.612324645514504e-12,
+    "resampled_overlap_max_vox": 0.0,
+    "seconds": 16.753685525996843
+  }
+}

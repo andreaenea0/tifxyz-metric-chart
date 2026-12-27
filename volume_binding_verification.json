@@ -1,0 +1,8 @@
+{
+  "scope": "Optional standalone compatibility overlay based on reviewed R2; original package and earlier README overlay unchanged",
+  "unit_tests": "11/11 PASS",
+  "explicit_source_binding": "nonempty string or positive integer volume/target_volume preserved verbatim; include exact binding in output UUID and source report; no inference",
+  "stale_metadata": "area/source omitted; invalid non-scalar binding omitted",
+  "native_no_binding_control": "PH1447 auto-grown OBJ, x/y/z TIFF and meta.json exactly byte-identical to reviewed R2",
+  "source_acquisition": "must be independently verified by operator; source binding is not claimed to verify registration"
+}

@@ -1,0 +1,80 @@
+{
+  "PH1447_w058": {
+    "oversample": 4,
+    "matched_sites": 1143311,
+    "source_overlap_max_vox": 3.777415196472282e-12,
+    "out_overlap_max_vox": 0.0,
+    "mean_vox": 0.1775957312272365,
+    "rms_vox": 0.31613850677514027,
+    "p95_vox": 0.6265298879156711,
+    "p99_vox": 1.2558031766061202,
+    "max_vox": 6.877591226977092,
+    "fraction_le_1voxel": 0.9821850747521891,
+    "fraction_le_2voxel": 0.9974967441054972
+  },
+  "PH1447_w060": {
+    "oversample": 4,
+    "matched_sites": 1193347,
+    "source_overlap_max_vox": 2.612324645514504e-12,
+    "out_overlap_max_vox": 0.0,
+    "mean_vox": 0.17521278858771133,
+    "rms_vox": 0.3178845000885129,
+    "p95_vox": 0.6283442830148687,
+    "p99_vox": 1.26370891823271,
+    "max_vox": 7.791125989906268,
+    "fraction_le_1voxel": 0.9820513228759112,
+    "fraction_le_2voxel": 0.9973670692598213
+  },
+  "PH1447_autogrown": {
+    "oversample": 4,
+    "matched_sites": 221107,
+    "source_overlap_max_vox": 1.9241955888598974e-09,
+    "out_overlap_max_vox": 0.0,
+    "mean_vox": 0.005089179445678324,
+    "rms_vox": 0.01363734538848572,
+    "p95_vox": 0.02063868181086201,
+    "p99_vox": 0.058658020914162196,
+    "max_vox": 0.596453893582269,
+    "fraction_le_1voxel": 1.0,
+    "fraction_le_2voxel": 1.0
+  },
+  "Frag4_optical": {
+    "oversample": 4,
+    "matched_sites": 259081,
+    "source_overlap_max_vox": 4.263256414560601e-14,
+    "out_overlap_max_vox": 0.0,
+    "mean_vox": 0.000639665206134675,
+    "rms_vox": 0.0024312451284540454,
+    "p95_vox": 0.0032304744384536346,
+    "p99_vox": 0.012483308883563393,
+    "max_vox": 0.0527494937285814,
+    "fraction_le_1voxel": 1.0,
+    "fraction_le_2voxel": 1.0
+  },
+  "Frag5_native": {
+    "oversample": 4,
+    "matched_sites": 3721,
+    "source_overlap_max_vox": 6.53081161378626e-13,
+    "out_overlap_max_vox": 0.0,
+    "mean_vox": 0.014034733836371181,
+    "rms_vox": 0.028031168347304385,
+    "p95_vox": 0.05883800923575215,
+    "p99_vox": 0.11386519730985505,
+    "max_vox": 0.2706036593051415,
+    "fraction_le_1voxel": 1.0,
+    "fraction_le_2voxel": 1.0
+  },
+  "PH1447_zdbg": {
+    "oversample": 4,
+    "matched_sites": 424478,
+    "source_overlap_max_vox": 2.0839141575178655e-12,
+    "out_overlap_max_vox": 0.0,
+    "mean_vox": 0.0304430241306549,
+    "rms_vox": 0.06489277030729114,
+    "p95_vox": 0.12832448837108967,
+    "p99_vox": 0.25731395715524874,
+    "max_vox": 1.5085206492777068,
+    "fraction_le_1voxel": 0.9998044657202494,
+    "fraction_le_2voxel": 1.0
+  }
+}

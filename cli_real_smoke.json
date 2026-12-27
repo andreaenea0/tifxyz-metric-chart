@@ -1,0 +1,37 @@
+{
+  "auto": {
+    "chart_accepted": true,
+    "raster_accepted": true,
+    "source_valid_vertices": 14336,
+    "source_faces": 27316,
+    "old_new_chart_metrics_exact": true,
+    "obj_vertices_exact_float32": true,
+    "obj_faces_exact": true,
+    "old_new_obj_exact_bytes": true,
+    "tifxyz_matches_mask": true,
+    "tifxyz_shape": [
+      149,
+      162,
+      3
+    ],
+    "old_new_tifxyz_coordinates_exact": true,
+    "new_meta_only_regenerated_fields": true
+  },
+  "w058": {
+    "chart_accepted": true,
+    "raster_accepted": false,
+    "source_valid_vertices": 72034,
+    "source_faces": 142548,
+    "old_new_chart_metrics_exact": true,
+    "obj_vertices_exact_float32": true,
+    "obj_faces_exact": true,
+    "old_new_obj_exact_bytes": true
+  },
+  "zdbg": {
+    "chart_accepted": false,
+    "raster_accepted": false,
+    "source_valid_vertices": 28064,
+    "source_faces": 52306,
+    "old_new_chart_metrics_exact": true
+  }
+}
